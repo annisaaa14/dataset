@@ -1,0 +1,16 @@
+Classification Report — Evaluasi Kategori dari Regresi
+=======================================================
+
+Jumlah data testing: 39,005
+Urutan kelas: Rendah, Sedang, Tinggi
+Prediksi kontinu dikategorikan langsung tanpa pembulatan.
+
+              precision    recall  f1-score   support
+
+      Rendah     0.9592    0.9578    0.9585     13044
+      Sedang     0.8960    0.8994    0.8977      8357
+      Tinggi     0.9702    0.9696    0.9699     17604
+
+    accuracy                         0.9506     39005
+   macro avg     0.9418    0.9423    0.9420     39005
+weighted avg     0.9506    0.9506    0.9506     39005

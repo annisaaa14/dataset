@@ -1,0 +1,15 @@
+Evaluasi Decision Tree Regressor
+=================================
+Dataset: dataset\nutrition_clean.csv
+Baris energy_100g > 37000 ditemukan sebelum training: 0
+Jumlah data training: 157667
+Jumlah data testing: 39417
+Total data yang digunakan: 197084
+Fitur input: energy_100g, fat_100g, saturated-fat_100g, carbohydrates_100g, sugars_100g, proteins_100g, salt_100g, fiber_100g
+Target: nutrition-score-fr_100g
+Rasio train/test: 80%/20%
+random_state: 42
+MAE: 0.548280
+RMSE: 1.742196
+R2: 0.962678
+Model: models\decision_tree_model.pkl

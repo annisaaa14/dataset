@@ -1,0 +1,50 @@
+Evaluasi Decision Tree Regressor — Group Split
+================================================
+Dataset: dataset\nutrition_clean_with_code.csv
+Indeks split: dataset\group_split_indices.npz
+Model acuan konfigurasi: models\decision_tree_model.pkl
+Total data: 197084
+Jumlah grup fitur unik: 143670
+Data training: 158079 baris; 114936 grup
+Data testing: 39005 baris; 28734 grup
+Kombinasi fitur lintas split: 0
+
+Fitur (urutan model): energy_100g, fat_100g, saturated-fat_100g, carbohydrates_100g, sugars_100g, proteins_100g, salt_100g, fiber_100g
+Target: nutrition-score-fr_100g
+Parameter DecisionTreeRegressor (disalin dari model lama):
+- ccp_alpha: 0.0
+- criterion: squared_error
+- max_depth: None
+- max_features: None
+- max_leaf_nodes: None
+- min_impurity_decrease: 0.0
+- min_samples_leaf: 1
+- min_samples_split: 2
+- min_weight_fraction_leaf: 0.0
+- monotonic_cst: None
+- random_state: 42
+- splitter: best
+
+Evaluasi hanya pada data testing:
+- MAE: 0.664172
+- RMSE: 1.884533
+- R2: 0.955788
+
+Kedalaman pohon: 35
+Jumlah leaf nodes: 29778
+
+Feature importance (terbesar ke terkecil):
+- saturated-fat_100g: 0.57198507
+- sugars_100g: 0.17223507
+- salt_100g: 0.16804937
+- fiber_100g: 0.04288233
+- energy_100g: 0.02546944
+- proteins_100g: 0.01089701
+- carbohydrates_100g: 0.00477296
+- fat_100g: 0.00370876
+
+Tidak dilakukan tuning parameter menggunakan data testing.
+Model lama tidak ditimpa; model ini disimpan sebagai artefak terpisah.
+Model baru: models\decision_tree_group_split.pkl
+Prediksi testing: hasil_analisis\prediksi_testing_group_split.csv
+Grafik importance: hasil_analisis\feature_importance_group_split.png
